@@ -64,5 +64,119 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Thoras.ai is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+Thoras.ai is an AI-native operator for production infrastructure that forecasts compute demand and automatically right-sizes Kubernetes workloads, CPUs, GPUs and inference capacity to eliminate cloud waste while preserving reliability. Its products include predictive pod rightsizing, GPU rightsizing, a unified GPU inference endpoint across inference providers, AI-powered cost forecasting and Karpenter observability, deployed into customer clusters and documented at docs.thoras.ai.
+
+**Areas:** Company · Kubernetes · Cloud Cost Optimization · Autoscaling · GPU · Artificial Intelligence · Infrastructure · FinOps
+
+## Thoras.ai on APIs.io
+
+Everything profiled for Thoras.ai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/thoras-ai/](https://apis.io/providers/thoras-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Thoras Kubernetes Custom Resources (thoras.ai/v1)](https://apis.io/apis/thoras-ai/thoras-ai-kubernetes-custom-resources/) — Thoras is self-hosted and is driven through Kubernetes custom resources in the thoras.ai API group, version v1 - AIScaleTarget (namespaced, per-workload…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [AIScaleTarget (thoras.ai/v1)](https://apis.io/schemas/thoras-ai/thoras-ai-aiscaletarget-v1/)
+- [ClusterAIScaleGrouping (thoras.ai/v1)](https://apis.io/schemas/thoras-ai/thoras-ai-clusteraiscalegrouping-v1/)
+- [ClusterAIScaleTemplate (thoras.ai/v1)](https://apis.io/schemas/thoras-ai/thoras-ai-clusteraiscaletemplate-v1/)
+- [DaemonSetAutoscaler (thoras.ai/v1)](https://apis.io/schemas/thoras-ai/thoras-ai-daemonsetautoscaler-v1/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Thoras.ai Authentication](https://apis.io/security/thoras-ai/thoras-ai-authentication/)
+- [Thoras.ai Domain Security](https://apis.io/security/thoras-ai/thoras-ai-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Thoras.ai Plans Pricing](https://apis.io/plans/thoras-ai/thoras-ai-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Thoras.ai Rate Limits](https://apis.io/rate-limits/thoras-ai/thoras-ai-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.thoras.ai/)
+- [Documentation](https://docs.thoras.ai)
+- [Getting started](https://docs.thoras.ai/getting-started/quickstart)
+- [API reference](https://docs.thoras.ai/reference/ast-definition)
+- [Blog](https://www.thoras.ai/blog)
+- [Terms of service](https://www.thoras.ai/terms-of-use)
+- [Privacy policy](https://www.thoras.ai/privacy-policy)
+- [GitHub](https://github.com/thoras-ai)
+
+## API Evangelist rating
+
+**Kin Score 31.4** — thin · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 58.3 |
+| Contract quality | 14.3 |
+| Contract governance | 16.4 |
+| Operational transparency | 26.2 |
+| Developer ergonomics | 64.3 |
+| Access clarity | 17.0 |
+
+**Agent readiness 16.4** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/thoras-ai/](https://apis.io/providers/thoras-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Thoras.ai: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/thoras-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
